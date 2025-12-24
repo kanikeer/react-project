@@ -1,0 +1,110 @@
+.signin-page {
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(15, 40, 70, 0.08);
+  text-align: center;
+}
+
+.signin-page h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #0f2846;
+}
+
+.signin-page input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  border: 1px solid #e6eef7;
+  border-radius: 10px;
+}
+
+.signin-page input:focus {
+  border-color: #4a8bff;
+  box-shadow: 0 0 6px rgba(74, 139, 255, 0.3);
+  outline: none;
+}
+
+.signin-page .btn {
+  width: 100%;
+  padding: 12px;
+  background: #0f2846;
+  color: #fff;
+  font-size: 17px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.signin-page .btn:hover {
+  background: #1e3a60;
+}
+
+.signin-page .muted {
+  color: #6c7a92;
+  font-size: 14px;
+}
+/* Tablet view */
+/* Tablet view: 768px - 1024px */
+@media (max-width: 1024px) {
+  .signin-page {
+    max-width: 360px;      /* Slightly narrower for tablet */
+    margin: 60px auto;     /* Reduce top/bottom margin */
+    padding: 24px;         /* Slightly smaller padding */
+  }
+
+  .signin-page h2 {
+    font-size: 24px;       /* Slightly smaller heading */
+    margin-bottom: 16px;
+  }
+
+  .signin-page input {
+    padding: 10px;         /* Reduce input padding */
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .signin-page .btn {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .signin-page .muted {
+    font-size: 13px;       /* Slightly smaller muted text */
+  }
+}
+/* Mobile & Tablet Responsiveness for Signin Page */
+@media (max-width: 480px) {
+
+  .signin-page {
+    margin: 40px 15px;
+    padding: 25px;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(15, 40, 70, 0.08);
+  }
+
+  .signin-page h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  .signin-page input {
+    padding: 10px;
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .signin-page .btn {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .signin-page .muted {
+    font-size: 13px;
+  }
+}

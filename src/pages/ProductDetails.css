@@ -1,0 +1,36 @@
+.product-details .detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.product-details img {
+  width: 100%;
+  border-radius: 10px;
+}
+/* Tablet view */
+/* Tablet view: 768px - 1024px */
+@media (max-width: 1024px) {
+  .product-details .detail-grid {
+    grid-template-columns: 1fr;   /* Stack columns vertically */
+    gap: 16px;                     /* Slightly smaller gap */
+  }
+
+  .product-details img {
+    width: 100%;                   /* Full width */
+    border-radius: 10px;           /* Keep same as desktop */
+  }
+}
+/* Mobile & Tablet Responsiveness for Product Details */
+@media (max-width: 768px) {
+  .product-details .detail-grid {
+    grid-template-columns: 1fr; /* Stack items vertically */
+    gap: 15px;
+  }
+
+  .product-details img {
+    width: 100%;
+    border-radius: 10px; /* Keep original radius */
+  }
+}

@@ -1,0 +1,50 @@
+:root {
+  --primary: #ffd400; 
+  --accent: #111;
+  --muted: #666;
+  --bg: #fffaf0;
+  --card: #ffffff;
+}
+* { 
+  box-sizing: border-box; 
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--accent);
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+/* Main layout */
+.main{
+  max-width:1200px;
+  margin:20px auto;
+  padding:0 12px
+}
+.page{
+  margin-bottom:28px
+}
+
+/* Tablet view */
+/* Tablet view (768px - 1024px) */
+@media (max-width: 1024px) {
+
+  body {
+    font-size: 15px;
+  }
+
+  .main {
+    max-width: 100%;
+    margin: 16px auto;
+    padding: 0 16px;  
+  }
+
+  .page {
+    margin-bottom: 24px;
+  }
+
+}
+

@@ -1,0 +1,252 @@
+.site-header {
+  background: linear-gradient(90deg, var(--accent), #222);
+  color: var(--primary);
+  padding: 12px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 60;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  font-weight: 900;
+  font-size: 20px;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-box {
+  background: var(--primary);
+  color: var(--accent);
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-weight: 900;
+}
+
+.main-nav a { margin-right: 12px; color: rgba(255,212,0,0.9); }
+
+.search {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  max-width: 520px;
+  margin: 0 20px;
+}
+
+.search input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: #fff;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn {
+  background: var(--primary);
+  color: var(--accent);
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.small { 
+    padding: 6px 10px; 
+    font-size: 13px; 
+}
+.btn.large { 
+    padding: 12px 18px; 
+    font-size: 16px; 
+}
+
+.link-btn { 
+    background: transparent; 
+    border: none; 
+    color: var(--primary);
+     cursor: pointer; 
+    }
+
+.icon-link {
+     color: var(--primary); 
+     font-weight: 700; 
+    }
+
+.profile { 
+    position: relative;
+ }
+
+.profile-btn {
+  background: transparent;
+  border: 1px solid rgba(255,212,0,0.2);
+  color: var(--primary);
+  padding: 6px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.profile-menu {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: var(--card);
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+ /* Tablet view */
+ /* Tablet view: 768px - 1024px */
+@media (max-width: 1024px) {
+  .header-inner {
+    max-width: 100%;
+    padding: 0 16px;
+    justify-content: space-between; /* Keep same alignment as desktop */
+    flex-wrap: nowrap;               /* No wrap, keep items inline */
+    gap: 12px;
+  }
+
+  .left {
+    gap: 12px;                        /* Slightly reduce spacing */
+  }
+
+  .brand {
+    font-size: 18px;                  /* Slightly smaller font */
+  }
+
+  .main-nav a {
+    margin-right: 10px;               /* Reduce spacing for tablet */
+    font-size: 14px;
+  }
+
+  .search {
+    max-width: 380px;                 /* Fit tablet screen */
+    flex: 1;
+    margin: 0 10px;
+  }
+
+  .search input {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .btn.large {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .btn.small {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+
+  .profile-menu {
+    top: 36px;                       /* Adjust dropdown slightly */
+  }
+}
+@media (max-width: 600px) {
+
+  .site-header {
+    padding: 8px 10px;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* ───── LINE 1 : BRAND + PRODUCTS ───── */
+  .left {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand {
+    font-size: 17px;
+    gap: 6px;
+    white-space: nowrap;
+  }
+
+  .logo-box {
+    padding: 4px 6px;
+    font-size: 13px;
+  }
+
+  .main-nav {
+    display: flex;
+  }
+
+  .main-nav a {
+    display: none;
+  }
+
+  .main-nav a:first-child {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary);
+  }
+
+  /* ───── LINE 2 : SEARCH + ACTIONS ───── */
+  .search {
+    width: calc(100% - 120px); /* space for actions */
+    margin: 0;
+  }
+
+  .search input {
+    padding: 9px 10px;
+    font-size: 14px;
+  }
+
+  .header-actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .btn.small {
+    padding: 5px 6px;
+    font-size: 11px;
+  }
+
+  .btn.large {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .profile-menu {
+    top: 34px;
+    right: 0;
+  }
+
+}
+

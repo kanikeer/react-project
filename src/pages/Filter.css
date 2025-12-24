@@ -1,0 +1,44 @@
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+  align-items: center;
+}
+
+.filters input,
+.filters select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ffd;
+  min-width: 160px;
+}
+/* Tablet view */
+@media (max-width: 1024px) {
+  .filters {
+    flex-wrap: wrap;        /* Same row, space illena next line */
+    gap: 10px;
+  }
+
+  .filters input,
+  .filters select {
+    min-width: 140px;       /* Tablet-ku konjam reduce */
+    padding: 8px;           /* Same feel maintain */
+  }
+}
+
+@media (max-width: 576px) {
+
+  /* Sort (select) small size */
+  .filters select {
+    padding: 6px 8px;     /* 🔽 height reduce */
+    font-size: 12.5px;    /* 🔽 text small */
+    border-radius: 6px;
+  }
+
+  /* If only sort has class like .sort */
+  .filters .sort {
+    padding: 6px 8px;
+    font-size: 12.5px;
+  }
+}
+

@@ -1,0 +1,43 @@
+.categories .cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cat {
+  background: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ffefb3;
+  color: var(--accent);
+}
+ /* Tablet view */
+ @media (max-width: 1024px) {
+
+  .categories .cats {
+    gap:5px;
+    justify-content: center;
+  }
+
+  .cat {
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+
+}
+/* Mobile view – EXACT 4 per row */
+@media (max-width: 767px) {
+
+  .categories .cats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 🔥 EXACT 4 */
+    gap: 8px;
+  }
+
+  .cat {
+    text-align: center;
+    padding: 10px 4px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+}
